@@ -1,0 +1,1 @@
+{"description":"Interface de discussion avec comptes, amis, serveurs et photo de profil recadrable.","engines":{"node":">=18"},"name":"interface-amis-et-serveurs","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}

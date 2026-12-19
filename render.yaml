@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: interface-amis-et-serveurs
+    runtime: node
+    plan: free
+    buildCommand: "true"
+    startCommand: node server.js
+    envVars:
+      - key: DATA_DIR
+        value: /tmp/data
